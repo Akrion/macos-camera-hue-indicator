@@ -50,7 +50,6 @@ Minimum required values:
 - `camera_watch.sh` is the **main watcher** referenced in this README (the one you should run).
 - `hue_1.2.1.sh` is the **default dependency** used by the watcher to control the Hue bridge.
 - `hue.sh` is a **legacy alternative** (kept for reference).
-- `zoom_hue_watch_simple.sh`, `zoom_hue_watch_updated.sh`, `zoom_hue_watch_robust.sh` are **alternative/experimental variants** and are not referenced by any other files in this repo.
 
 ## Notes (why camera on/off can “stop working”)
 
