@@ -25,7 +25,7 @@ CAMERA_ACTIVE=0 # 0 inactive, 1 active
 
 log_msg() {
   # log to stderr so stdout can be piped/redirected cleanly
-  printf '[%s] %s\n' "$(date '+%H:%M:%S')" "$*" >&2
+  printf '[%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$*" >&2
 }
 
 hue_state() {
